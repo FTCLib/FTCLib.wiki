@@ -64,7 +64,7 @@ public class MyOpMode extends LienarOpMode {
 }
 ```
 Inside of the `runOpMode()` method will be all calls made. You should include a method call `waitForStart();` which will
-wait to run the code that follows that line until the _play_ button has been pressed on the Driver Station. You can also include a `while (opModeIsActive() && !isStopRequested())` loop that will run the code inside until the _stop_ button is pressed. Finally, you must annotate the method the same way you annotate an iterative OpMode:
+wait to run the code that follows that line until the _play_ button has been pressed on the Driver Station. You can also include a `while (opModeIsActive() && !isStopRequested())` loop that will run the code inside until the _stop_ button is pressed. Finally, you must annotate the classfile the same way you annotate an iterative OpMode:
 ```java
 package org.firstinspires.ftc.teamcode.OpModes;
 
