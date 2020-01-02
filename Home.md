@@ -9,7 +9,7 @@ If you are downloading the .zip, you can find it here:
 
 If you are cloning a fork of the repository, here are the basic steps:
 1. Open Git bash
-2. In the command line, you should use:<br/>`$git clone https://github.com/User/FTCLib.git`<br/>Replace user with your username as the fork is under your github username.
+2. In the command line, you should use:<br/>`git clone https://github.com/User/FTCLib.git`<br/>Replace user with your username as the fork is under your github username.
 3. Wait for the repository to be cloned.
 
 Once you have the repository, open the project in Android Studio. There you will see the TeamCode folder. This is where you will write your robot code.
