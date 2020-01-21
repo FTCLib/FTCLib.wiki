@@ -171,3 +171,17 @@ public void getNumRevolutions() {
   return getEncoderCount() / TICKS_PER_REV;
 }
 ```
+## The MotorEx Abstract Class
+In the _com.arcrobotics.ftclib_ package, there is a folder labeled hardware. Within this is the sub-folder for motors. In this level, you will see the **MotorEx.java** file. The import for this class is `import com.arcrobotics.ftclib.hardware.motors.MotorEx`. In this file are the instructions for how you can create a custom motor with extended features using this classfile.
+
+Let's say you, again, create the code for a Yellow Jacket. If you take a look in the motors package, you will see two classfiles: MotorImpl and MotorImplEx. We will be creating our custom motor with the MotorImpl class and extending it using MotorImplEx.
+
+### MotorImpl
+The MotorImpl classfile has a child class CustomMotor. In your opmode, you can pass the hardware map, name of the motor in the configuration, and the counts per revolution of the output shaft (should be specified in the tech specs of the motor). For example, in the opmode you would call:
+```java
+MotorImpl myMotor = new MotorImpl(hardwareMap, "random_motor", 383.6);
+```
+This creates a MotorImpl object that references a motor in the configuration with the name "random_motor". Then, you have access to all the methods that MotorImpl offers!
+
+### MotorImplEx
+This is an extended MotorImpl object. Take a look at the classfile itself to understand what it does... it's pretty self-intuitive. There are four ways to create a MotorImplEx object through its four constructors. Take a look at what it does and how it works. There's also an example in the TeamCode folder of this project repository.
