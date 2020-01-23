@@ -40,6 +40,8 @@ In this case, our four drive motors are frontLeft, frontRight, backLeft, and bac
 ## Calling the Drive Methods
 Read the comments and documentation from the classfile for MecanumDrive to understand how to use the methods. Here is a sample method call for a basic robot-centric:
 ```java
-driveTrain.driveRobotCentric(gamepad1.left_stick_x, gamepad1.left_stick_y, gamepad1.right_stick_x);
+driveTrain.driveRobotCentric(gamepad1.left_stick_x,
+                             gamepad1.left_stick_y,
+                             gamepad1.right_stick_x);
 ```
 Put this in your `loop()` method in iterative or within a code loop in linear (e.g. `while(opModeIsActive()) {}`).
