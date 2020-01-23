@@ -21,3 +21,25 @@ H-Drive, or holonomic drive, is a drivetrain that allows one to have 360 degrees
 
 ---
 Read the classfiles for more information!
+
+---
+# Constructing a Drivebase
+In your OpMode, you will need to create a drivebase object. Depending on your drivetrain, you will need to create an instance object for it. We can do this simply within our OpMode. If you are using subsystems for command-based, it will be laid out a bit differently, but the ideas will be the same.
+
+## Creating the Object
+Let's say we have a mecanum drivetrain. Let's declare our MecanumDrive object.
+```java
+private MecanumDrive driveTrain;
+```
+Then, upon initialization, we need to instantiate the object. This will be done in the `init()` method in iterative and in `runOpMode()` but before `waitForStart();`.
+```java
+driveTrain = new MecanumDrive(frontLeft, frontRight, backLeft, backRight);
+```
+In this case, our four drive motors are frontLeft, frontRight, backLeft, and backRight.
+
+## Calling the Drive Methods
+Read the comments and documentation from the classfile for MecanumDrive to understand how to use the methods. Here is a sample method call for a basic robot-centric:
+```java
+driveTrain.driveRobotCentric(gamepad1.left_stick_x, gamepad1.left_stick_y, gamepad1.right_stick_x);
+```
+Put this in your `loop()` method in iterative or within a code loop in linear (e.g. `while(opModeIsActive()) {}`).
